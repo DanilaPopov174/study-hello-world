@@ -40,7 +40,94 @@ public class Main {
                 System.out.println("Пора в институт123");
             }
         }
+        {
+            Scanner scanner = new Scanner(System.in);
+            int numberA = scanner.nextInt();
+            int numberB = scanner.nextInt();
+            int max = numberA > numberB ? numberA : numberB;
+            System.out.println(max);
+
+        }
+
+        {
+            public static String string1 = "Амиго";
+            public static String string2 = string1;
+            public static String string3 = new String(string1);
+
+            public static void main(String[] args) {
+            String same = "ссылки на строки одинаковые";
+            String different = "ссылки на строки разные";
+            System.out.println(string1 == string2 ? same : different);
+            System.out.println(string2 == string3 ? same : different);
+            System.out.println(string1 == string3 ? same : different);
+        }
+
+        }
+
+        {
+            Scanner scanner = new Scanner(System.in);
+            int summa = 0;
+            while (scanner.hasNextInt()){
+                int number = scanner.nextInt();
+                summa = summa + number;
+            }
+            String word = scanner.next();
+            if (word.equalsIgnoreCase("ENTER"))
+                System.out.println(summa);
+
+        }
+
+        {
+            int line = 0;
+            while (line < 5){
+                int stroka = 0;
+                while (stroka < 10){
+                    System.out.print("Q");
+                    stroka++;
+                }
+                System.out.println();
+                line++;
+            }
+
+        }
+
+        {
+            int line = 1;
+            while (line <= 10) {
+                int width = 1;
+                while (width <= 20) {
+                    if (line == 1 || line == 10) {
+                        System.out.print("Б");
+                    } else if (width == 1 || width == 20) {
+                        System.out.print("Б");
+                    } else {
+                        System.out.print(" ");
+                    }
+                    width++;
+                }
+                System.out.println();
+                line++;
+
+            }
+
+        }
+
+        {
+            public static void main(String[] args) {
+            int a = 0;
+            int summ = 0;
+            while ( a <= 100 )
+            {
+                if ( ( a % 3) != 0 ) {
+                    summ += a;
+                }   else    {
+                    a++;
+                    continue;
+                }
+                a++;
+            }
+            System.out.println(summ);
+            }
+        }
 
     }
-
-}
