@@ -130,4 +130,38 @@ public class Main {
             }
         }
 
+        {
+            Scanner console = new Scanner(System.in);
+
+            int max = Integer.MIN_VALUE;
+            while (console.hasNextInt()) {
+                int x = console.nextInt();
+                if (x % 2 == 0 && x > max) {
+                    max = x;
+                }
+            }
+            System.out.println(max);
+        }
+
+            // 02.11.2026 Самая сложная задача на текущий момент из которых доводилось делать
+            // В ТРЕБОВАНИЯХ К ИСПОЛНЕНИЮ :
+            // Программа должна выводить на экран второе минимальное из введенных целых чисел.
+            // Если введено несколько вторых минимальных чисел, необходимо вывести любое.
+        {
+            Scanner scanner = new Scanner(System.in);
+            int min1 = Integer.MAX_VALUE;
+            int min2 = Integer.MAX_VALUE;
+            while (scanner.hasNextInt())    {
+                int x = scanner.nextInt();
+                if ( x < min1 && x <= min2 )    {
+                    min2 = min1;
+                    min1 = x;
+                } else if ( x < min2 && x > min1 ) {
+                    min2 = x;
+                }
+            }
+            System.out.println(min2);
+
+        }
+
     }
